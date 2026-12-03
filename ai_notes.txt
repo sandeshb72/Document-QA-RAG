@@ -1,0 +1,7 @@
+Retrieval augmented generation (RAG) combines information retrieval with a large language model. A question is embedded as a vector and compared with vectors representing document chunks. Relevant passages are provided to the language model as context. This can improve grounding, but it does not guarantee factual accuracy.
+
+An AI agent is a system that uses a model to select actions or tools in pursuit of a task. A SQL agent can inspect a database schema, generate a query, call a read-only execution tool, and use the returned rows to answer a user's question. Tool calls should be validated and bounded to reduce unintended actions.
+
+A REST API exposes resources or operations through HTTP endpoints. FastAPI is a Python framework that supports request validation, JSON responses, and automatic OpenAPI documentation. POST requests can carry question text or uploaded files to the server.
+
+Vector embeddings are numerical representations of information. Semantic embeddings aim to capture meaning, while lexical vectors primarily capture token overlap. Cosine similarity compares vector directions. FAISS provides efficient similarity search over vector indexes.
